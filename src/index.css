@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-tosca-primary: #00BFA5;
+  --color-tosca-dark: #009688;
+  --color-tosca-light: rgba(0, 191, 165, 0.15);
+  --color-navy: #1F2937;
+  --color-bg-base: #0B0E14;
+}
+
+/* Global body modifications for bento styling */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-base);
+  color: #F1F5F9;
+}
+
+/* Custom styles for Bento Box cards */
+.bento-card {
+  background-color: #1E293B; /* Slate-800 equivalent background */
+  border-radius: 1.5rem; /* Modern rounded curves (24px) */
+  border: 1px solid rgba(255, 255, 255, 0.05); /* Subtle contrast edge */
+  padding: 1.75rem; /* Generous padding equivalent to p-7 */
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.4); /* Dark elevated shadow */
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bento-card:hover {
+  box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.6);
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Accent Button matching .accent-btn from the design */
+.accent-btn {
+  background-color: #00BFA5;
+  color: white;
+  border-radius: 24px;
+  transition: opacity 0.2s, background-color 0.2s;
+}
+
+.accent-btn:hover {
+  opacity: 0.9;
+  background-color: #009688;
+}
+
+/* Nav Item styling from the design */
+.nav-item {
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+}
+
+/* Custom rounded action buttons */
+.btn-rounded {
+  border-radius: 24px;
+}
